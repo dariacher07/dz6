@@ -1,0 +1,6 @@
+﻿enum BankAccount
+{
+    Current,
+    Savings
+}
+
